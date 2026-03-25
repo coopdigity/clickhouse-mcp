@@ -1,0 +1,20 @@
+{
+  "name": "mcp-clickhouse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ClickHouse MCP server for Claude Code",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@clickhouse/client": "^1.8.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.7.3"
+  }
+}
